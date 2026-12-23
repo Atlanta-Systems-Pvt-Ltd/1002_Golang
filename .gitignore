@@ -1,0 +1,6 @@
+/bin/
+/logs/
+/.vs/
+*.exe
+*.env
+*.local.env
